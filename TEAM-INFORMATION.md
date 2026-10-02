@@ -1,5 +1,6 @@
 ![alt](url)
-<img width="1024" height="1536" alt="WhatsApp Image 2026-10-01 at 11 10 59 PM" src="https://github.com/user-attachments/assets/320b313f-eb90-4be9-87a5-8f8d0506f0c7" />
+
+<img width="683" height="1024" alt="image" src="https://github.com/user-attachments/assets/f3fe1392-1d46-4289-86c2-7f64c6622ae5" />
 
 MEMBERS ARE:
 1 A VINOD KUMAR
